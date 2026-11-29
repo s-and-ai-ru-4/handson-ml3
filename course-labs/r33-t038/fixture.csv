@@ -1,0 +1,9 @@
+record_id,group_id,x1,x2,label
+s1,grp_a,0,1,0
+s2,grp_c,1,1,0
+s3,grp_d,2,1,0
+s4,grp_b,3,1,0
+s5,grp_b,4,1,1
+s6,grp_c,5,1,1
+s7,grp_d,6,1,1
+s8,grp_a,7,1,1
