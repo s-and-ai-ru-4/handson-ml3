@@ -1,0 +1,270 @@
+{
+  "task_id": "R33-T037",
+  "environment": {
+    "python_version": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "dependencies": "stdlib-only"
+  },
+  "inputs": [
+    {
+      "record_id": "d1",
+      "timestamp": "2025-01-01",
+      "value": 10.0
+    },
+    {
+      "record_id": "d2",
+      "timestamp": "2025-01-02",
+      "value": 12.0
+    },
+    {
+      "record_id": "d3",
+      "timestamp": "2025-01-03",
+      "value": 11.0
+    },
+    {
+      "record_id": "d4",
+      "timestamp": "2025-01-04",
+      "value": 13.0
+    },
+    {
+      "record_id": "d5",
+      "timestamp": "2025-01-05",
+      "value": 15.0
+    },
+    {
+      "record_id": "d6",
+      "timestamp": "2025-01-06",
+      "value": 14.0
+    },
+    {
+      "record_id": "d7",
+      "timestamp": "2025-01-07",
+      "value": 16.0
+    },
+    {
+      "record_id": "d8",
+      "timestamp": "2025-01-08",
+      "value": 18.0
+    },
+    {
+      "record_id": "d9",
+      "timestamp": "2025-01-09",
+      "value": 17.0
+    },
+    {
+      "record_id": "d10",
+      "timestamp": "2025-01-10",
+      "value": 19.0
+    }
+  ],
+  "config": {
+    "schema_version": "1.0",
+    "seed": 42,
+    "is_synthetic_fixture": true,
+    "feature_ordering": [
+      "lag_2",
+      "lag_1"
+    ],
+    "split_ids": {
+      "train": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "val": [
+        "d7",
+        "d8"
+      ],
+      "test": [
+        "d9",
+        "d10"
+      ]
+    },
+    "algorithm_settings": {
+      "cell_type": "scalar_lstm_cell",
+      "window_size": 2,
+      "hidden_units": 1,
+      "forget_bias": 1.0,
+      "shuffle": false
+    },
+    "environment": {
+      "python_version": "3.15.2",
+      "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+      "dependencies": "stdlib-only"
+    }
+  },
+  "expected_vs_actual": {
+    "train_ids": {
+      "expected": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "actual": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ]
+    },
+    "val_ids": {
+      "expected": [
+        "d7",
+        "d8"
+      ],
+      "actual": [
+        "d7",
+        "d8"
+      ]
+    },
+    "test_ids": {
+      "expected": [
+        "d9",
+        "d10"
+      ],
+      "actual": [
+        "d9",
+        "d10"
+      ]
+    },
+    "val_predictions": {
+      "expected": [
+        14.359941,
+        14.828035
+      ],
+      "actual": [
+        14.359941,
+        14.828035
+      ]
+    },
+    "test_predictions": {
+      "expected": [
+        15.259939,
+        15.201499
+      ],
+      "actual": [
+        15.259939,
+        15.201499
+      ]
+    },
+    "reload_matches_exact": {
+      "expected": true,
+      "actual": true
+    }
+  },
+  "splits": {
+    "train": {
+      "split_record_ids": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "target_record_ids": [
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "windows": [
+        [
+          10.0,
+          12.0
+        ],
+        [
+          12.0,
+          11.0
+        ],
+        [
+          11.0,
+          13.0
+        ],
+        [
+          13.0,
+          15.0
+        ]
+      ],
+      "actual": [
+        11.0,
+        13.0,
+        15.0,
+        14.0
+      ],
+      "predicted": [
+        12.768923,
+        12.844828,
+        13.040847,
+        14.345402
+      ],
+      "mae": 1.057163
+    },
+    "val": {
+      "split_record_ids": [
+        "d7",
+        "d8"
+      ],
+      "target_record_ids": [
+        "d7",
+        "d8"
+      ],
+      "windows": [
+        [
+          15.0,
+          14.0
+        ],
+        [
+          14.0,
+          16.0
+        ]
+      ],
+      "actual": [
+        16.0,
+        18.0
+      ],
+      "predicted": [
+        14.359941,
+        14.828035
+      ],
+      "mae": 2.406012
+    },
+    "test": {
+      "split_record_ids": [
+        "d9",
+        "d10"
+      ],
+      "target_record_ids": [
+        "d9",
+        "d10"
+      ],
+      "windows": [
+        [
+          16.0,
+          18.0
+        ],
+        [
+          18.0,
+          17.0
+        ]
+      ],
+      "actual": [
+        17.0,
+        19.0
+      ],
+      "predicted": [
+        15.259939,
+        15.201499
+      ],
+      "mae": 2.769281
+    }
+  }
+}
