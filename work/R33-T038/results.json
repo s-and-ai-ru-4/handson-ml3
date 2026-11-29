@@ -1,0 +1,172 @@
+{
+  "task_id": "R33-T038",
+  "environment": {
+    "python_version": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "dependencies": "stdlib-only"
+  },
+  "inputs": [
+    {
+      "record_id": "s1",
+      "group_id": "grp_a",
+      "x1": 0.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "s2",
+      "group_id": "grp_c",
+      "x1": 1.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "s3",
+      "group_id": "grp_d",
+      "x1": 2.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "s4",
+      "group_id": "grp_b",
+      "x1": 3.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "s5",
+      "group_id": "grp_b",
+      "x1": 4.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "s6",
+      "group_id": "grp_c",
+      "x1": 5.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "s7",
+      "group_id": "grp_d",
+      "x1": 6.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "s8",
+      "group_id": "grp_a",
+      "x1": 7.0,
+      "x2": 1.0,
+      "label": 1
+    }
+  ],
+  "expected_vs_actual": {
+    "clean_test_error_count": {
+      "expected": 0,
+      "actual": 0
+    },
+    "injected_error_row": {
+      "expected": {
+        "record_id": "s3",
+        "expected_value": 0,
+        "predicted_value": 1,
+        "reason_category": "injected_prediction_override"
+      },
+      "actual": {
+        "record_id": "s3",
+        "expected_value": 0,
+        "predicted_value": 1,
+        "reason_category": "injected_prediction_override"
+      }
+    },
+    "correct_record_s7_excluded": {
+      "expected": true,
+      "actual": true
+    },
+    "aggregate_error_count": {
+      "expected": 1,
+      "actual": 1
+    }
+  },
+  "analysis": {
+    "split_record_ids": {
+      "train": [
+        "s1",
+        "s4",
+        "s5",
+        "s8"
+      ],
+      "val": [
+        "s2",
+        "s6"
+      ],
+      "test": [
+        "s3",
+        "s7"
+      ]
+    },
+    "val_report": {
+      "data_source": "synthetic_classification_fixture_only",
+      "disclaimer": "Synthetic 8-row fixture for error-report verification only; not real observations or evidence of real-world performance.",
+      "evaluated_record_ids": [
+        "s2",
+        "s6"
+      ],
+      "error_rows": [],
+      "summary": {
+        "total_evaluated": 2,
+        "correct_count": 2,
+        "error_count": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "counts_by_reason": {}
+      }
+    },
+    "clean_test_report": {
+      "data_source": "synthetic_classification_fixture_only",
+      "disclaimer": "Synthetic 8-row fixture for error-report verification only; not real observations or evidence of real-world performance.",
+      "evaluated_record_ids": [
+        "s3",
+        "s7"
+      ],
+      "error_rows": [],
+      "summary": {
+        "total_evaluated": 2,
+        "correct_count": 2,
+        "error_count": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "counts_by_reason": {}
+      }
+    },
+    "injected_test_report": {
+      "data_source": "synthetic_classification_fixture_only",
+      "disclaimer": "Synthetic 8-row fixture for error-report verification only; not real observations or evidence of real-world performance.",
+      "evaluated_record_ids": [
+        "s3",
+        "s7"
+      ],
+      "error_rows": [
+        {
+          "record_id": "s3",
+          "expected_value": 0,
+          "predicted_value": 1,
+          "reason_category": "injected_prediction_override"
+        }
+      ],
+      "summary": {
+        "total_evaluated": 2,
+        "correct_count": 1,
+        "error_count": 1,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "counts_by_reason": {
+          "injected_prediction_override": 1
+        }
+      }
+    }
+  }
+}
