@@ -1,0 +1,499 @@
+{
+  "task_id": "R33-T036",
+  "environment": {
+    "python_version": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "third_party_packages": "none (Python standard library only)"
+  },
+  "inputs": [
+    {
+      "record_id": "r1",
+      "group_id": "g1",
+      "x1": 0.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "r2",
+      "group_id": "g3",
+      "x1": 1.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "r3",
+      "group_id": "g4",
+      "x1": 2.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "r4",
+      "group_id": "g2",
+      "x1": 3.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "r5",
+      "group_id": "g2",
+      "x1": 4.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "r6",
+      "group_id": "g3",
+      "x1": 5.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "r7",
+      "group_id": "g4",
+      "x1": 6.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "r8",
+      "group_id": "g1",
+      "x1": 7.0,
+      "x2": 1.0,
+      "label": 1
+    }
+  ],
+  "expected_vs_actual": {
+    "test_record_ids": {
+      "expected": [
+        "r3",
+        "r7"
+      ],
+      "actual": [
+        "r3",
+        "r7"
+      ]
+    },
+    "test_predictions_0deg": {
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ]
+    },
+    "test_pred_shape": {
+      "expected": [
+        2
+      ],
+      "actual": [
+        2
+      ]
+    },
+    "test_proba_shape": {
+      "expected": [
+        2,
+        2
+      ],
+      "actual": [
+        2,
+        2
+      ]
+    },
+    "test_log_loss_0deg": {
+      "expected": 0.182322,
+      "actual": 0.182322
+    },
+    "step_count_0deg": {
+      "expected": 3,
+      "actual": 3
+    },
+    "step_count_45deg": {
+      "expected": 6,
+      "actual": 6
+    },
+    "naive_baseline_labelled": {
+      "expected": true,
+      "actual": true
+    }
+  },
+  "runs": {
+    "stump_0deg": {
+      "data_source": "synthetic_smoke_fixture_only",
+      "disclaimer": "Synthetic 8-row fixture for CPU pipeline verification only; not real observations and not evidence of real-world performance.",
+      "sample_count": 8,
+      "model": {
+        "model_type": "axis_decision_stump",
+        "is_naive_baseline": false,
+        "seed": 42,
+        "angle_deg": 0.0,
+        "epochs": 1,
+        "step_count": 3
+      },
+      "splits": {
+        "train": {
+          "record_ids": [
+            "r1",
+            "r4",
+            "r5",
+            "r8"
+          ],
+          "labels": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "predictions": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "probabilities": [
+            [
+              0.833333,
+              0.166667
+            ],
+            [
+              0.833333,
+              0.166667
+            ],
+            [
+              0.166667,
+              0.833333
+            ],
+            [
+              0.166667,
+              0.833333
+            ]
+          ],
+          "pred_shape": [
+            4
+          ],
+          "proba_shape": [
+            4,
+            2
+          ],
+          "log_loss": 0.182322
+        },
+        "val": {
+          "record_ids": [
+            "r2",
+            "r6"
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "predictions": [
+            0,
+            1
+          ],
+          "probabilities": [
+            [
+              0.833333,
+              0.166667
+            ],
+            [
+              0.166667,
+              0.833333
+            ]
+          ],
+          "pred_shape": [
+            2
+          ],
+          "proba_shape": [
+            2,
+            2
+          ],
+          "log_loss": 0.182322
+        },
+        "test": {
+          "record_ids": [
+            "r3",
+            "r7"
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "predictions": [
+            0,
+            1
+          ],
+          "probabilities": [
+            [
+              0.833333,
+              0.166667
+            ],
+            [
+              0.166667,
+              0.833333
+            ]
+          ],
+          "pred_shape": [
+            2
+          ],
+          "proba_shape": [
+            2,
+            2
+          ],
+          "log_loss": 0.182322
+        }
+      }
+    },
+    "stump_45deg": {
+      "data_source": "synthetic_smoke_fixture_only",
+      "disclaimer": "Synthetic 8-row fixture for CPU pipeline verification only; not real observations and not evidence of real-world performance.",
+      "sample_count": 8,
+      "model": {
+        "model_type": "axis_decision_stump",
+        "is_naive_baseline": false,
+        "seed": 42,
+        "angle_deg": 45.0,
+        "epochs": 1,
+        "step_count": 6
+      },
+      "splits": {
+        "train": {
+          "record_ids": [
+            "r1",
+            "r4",
+            "r5",
+            "r8"
+          ],
+          "labels": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "predictions": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "probabilities": [
+            [
+              0.833333,
+              0.166667
+            ],
+            [
+              0.833333,
+              0.166667
+            ],
+            [
+              0.166667,
+              0.833333
+            ],
+            [
+              0.166667,
+              0.833333
+            ]
+          ],
+          "pred_shape": [
+            4
+          ],
+          "proba_shape": [
+            4,
+            2
+          ],
+          "log_loss": 0.182322
+        },
+        "val": {
+          "record_ids": [
+            "r2",
+            "r6"
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "predictions": [
+            0,
+            1
+          ],
+          "probabilities": [
+            [
+              0.833333,
+              0.166667
+            ],
+            [
+              0.166667,
+              0.833333
+            ]
+          ],
+          "pred_shape": [
+            2
+          ],
+          "proba_shape": [
+            2,
+            2
+          ],
+          "log_loss": 0.182322
+        },
+        "test": {
+          "record_ids": [
+            "r3",
+            "r7"
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "predictions": [
+            0,
+            1
+          ],
+          "probabilities": [
+            [
+              0.833333,
+              0.166667
+            ],
+            [
+              0.166667,
+              0.833333
+            ]
+          ],
+          "pred_shape": [
+            2
+          ],
+          "proba_shape": [
+            2,
+            2
+          ],
+          "log_loss": 0.182322
+        }
+      }
+    },
+    "naive_baseline": {
+      "data_source": "synthetic_smoke_fixture_only",
+      "disclaimer": "Synthetic 8-row fixture for CPU pipeline verification only; not real observations and not evidence of real-world performance.",
+      "sample_count": 8,
+      "model": {
+        "model_type": "constant_majority_baseline",
+        "is_naive_baseline": true,
+        "seed": 42,
+        "angle_deg": 0.0,
+        "epochs": 1,
+        "step_count": 1
+      },
+      "splits": {
+        "train": {
+          "record_ids": [
+            "r1",
+            "r4",
+            "r5",
+            "r8"
+          ],
+          "labels": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "predictions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probabilities": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "pred_shape": [
+            4
+          ],
+          "proba_shape": [
+            4,
+            2
+          ],
+          "log_loss": 0.693147
+        },
+        "val": {
+          "record_ids": [
+            "r2",
+            "r6"
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "predictions": [
+            0,
+            0
+          ],
+          "probabilities": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "pred_shape": [
+            2
+          ],
+          "proba_shape": [
+            2,
+            2
+          ],
+          "log_loss": 0.693147
+        },
+        "test": {
+          "record_ids": [
+            "r3",
+            "r7"
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "predictions": [
+            0,
+            0
+          ],
+          "probabilities": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "pred_shape": [
+            2
+          ],
+          "proba_shape": [
+            2,
+            2
+          ],
+          "log_loss": 0.693147
+        }
+      }
+    }
+  }
+}
