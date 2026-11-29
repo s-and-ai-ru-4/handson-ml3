@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "seed": 42,
+  "is_synthetic_fixture": true,
+  "feature_ordering": [
+    "lag_2",
+    "lag_1"
+  ],
+  "split_ids": {
+    "train": [
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6"
+    ],
+    "val": [
+      "d7",
+      "d8"
+    ],
+    "test": [
+      "d9",
+      "d10"
+    ]
+  },
+  "algorithm_settings": {
+    "cell_type": "scalar_lstm_cell",
+    "window_size": 2,
+    "hidden_units": 1,
+    "forget_bias": 1.0,
+    "shuffle": false
+  },
+  "environment": {
+    "python_version": "3.x",
+    "dependencies": "stdlib-only"
+  }
+}
