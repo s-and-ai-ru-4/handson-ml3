@@ -1,0 +1,290 @@
+{
+  "task_id": "R33-T040",
+  "environment": {
+    "python_version": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "dependencies": "stdlib-only"
+  },
+  "inputs": [
+    {
+      "record_id": "img_1",
+      "group_id": "g_train",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_2",
+      "group_id": "g_val",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_3",
+      "group_id": "g_test",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_4",
+      "group_id": "g_train",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "img_5",
+      "group_id": "g_val",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "img_6",
+      "group_id": "g_test",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    }
+  ],
+  "expected_vs_actual": {
+    "within_tolerance_1e_9": {
+      "expected": true,
+      "actual": true
+    },
+    "img_3_label_and_prob": {
+      "expected": [
+        0,
+        0.017986
+      ],
+      "actual": [
+        0,
+        0.017986
+      ]
+    },
+    "img_6_label_and_prob": {
+      "expected": [
+        1,
+        0.982014
+      ],
+      "actual": [
+        1,
+        0.982014
+      ]
+    },
+    "img_6_bbox": {
+      "expected": [
+        0.0,
+        0.0,
+        0.982014,
+        0.982014
+      ],
+      "actual": [
+        0.0,
+        0.0,
+        0.982014,
+        0.982014
+      ]
+    }
+  },
+  "demo_output": {
+    "data_source": "synthetic_4x4_grayscale_fixture_only",
+    "disclaimer": "Synthetic 6-image 4x4 grayscale fixture for saved-pipeline verification only; not a real vision dataset or evidence of real-world performance.",
+    "tolerance": 1e-09,
+    "before_save_test_predictions": [
+      {
+        "record_id": "img_3",
+        "class_prob": 0.017986,
+        "predicted_label": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          0.017986,
+          0.017986
+        ]
+      },
+      {
+        "record_id": "img_6",
+        "class_prob": 0.982014,
+        "predicted_label": 1,
+        "bbox": [
+          0.0,
+          0.0,
+          0.982014,
+          0.982014
+        ]
+      }
+    ],
+    "after_reload_test_predictions": [
+      {
+        "record_id": "img_3",
+        "class_prob": 0.017986,
+        "predicted_label": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          0.017986,
+          0.017986
+        ]
+      },
+      {
+        "record_id": "img_6",
+        "class_prob": 0.982014,
+        "predicted_label": 1,
+        "bbox": [
+          0.0,
+          0.0,
+          0.982014,
+          0.982014
+        ]
+      }
+    ],
+    "within_tolerance": true
+  }
+}

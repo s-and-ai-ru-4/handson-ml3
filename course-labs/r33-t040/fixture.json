@@ -1,0 +1,72 @@
+{
+  "is_synthetic_fixture": true,
+  "description": "Six synthetic 4x4 grayscale images for CPU smoke verification only (not a real dataset).",
+  "records": [
+    {
+      "record_id": "img_1",
+      "group_id": "g_train",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_2",
+      "group_id": "g_val",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_3",
+      "group_id": "g_test",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_4",
+      "group_id": "g_train",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "img_5",
+      "group_id": "g_val",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "img_6",
+      "group_id": "g_test",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    }
+  ]
+}
