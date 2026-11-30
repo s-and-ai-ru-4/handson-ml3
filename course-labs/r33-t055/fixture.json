@@ -1,0 +1,15 @@
+{
+  "dataset_type": "synthetic classification pipeline fixture",
+  "schema": {"record_id": "stable string", "group_id": "stable string", "x1": "integer", "x2": "integer", "label": "integer 0 or 1"},
+  "splits": {"train": ["r1", "r2", "r3", "r5", "r6"], "validation": ["r4", "r7"], "test": ["r8"]},
+  "records": [
+    {"record_id": "r1", "group_id": "g1", "x1": 0, "x2": 1, "label": 0},
+    {"record_id": "r2", "group_id": "g2", "x1": 1, "x2": 1, "label": 0},
+    {"record_id": "r3", "group_id": "g3", "x1": 2, "x2": 1, "label": 0},
+    {"record_id": "r4", "group_id": "g4", "x1": 3, "x2": 1, "label": 0},
+    {"record_id": "r5", "group_id": "g5", "x1": 4, "x2": 1, "label": 1},
+    {"record_id": "r6", "group_id": "g6", "x1": 5, "x2": 1, "label": 1},
+    {"record_id": "r7", "group_id": "g7", "x1": 6, "x2": 1, "label": 1},
+    {"record_id": "r8", "group_id": "g8", "x1": 7, "x2": 1, "label": 1}
+  ]
+}
