@@ -1,0 +1,33 @@
+$ python3 -m unittest discover -s course-labs/r33-t042 -p "test_*.py" -v
+exit_code=0
+test_all_records_are_present (test_pipeline.TestR33T042.test_all_records_are_present) ... ok
+test_corrupted_centroid_expected_results (test_pipeline.TestR33T042.test_corrupted_centroid_expected_results) ... ok
+test_corrupted_manifest_is_rejected (test_pipeline.TestR33T042.test_corrupted_manifest_is_rejected) ... ok
+test_duplicate_record_ids_are_rejected (test_pipeline.TestR33T042.test_duplicate_record_ids_are_rejected) ... ok
+test_empty_and_none_record_id_are_rejected (test_pipeline.TestR33T042.test_empty_and_none_record_id_are_rejected) ... ok
+test_empty_records_are_rejected (test_pipeline.TestR33T042.test_empty_records_are_rejected) ... ok
+test_group_and_user_are_kept_together (test_pipeline.TestR33T042.test_group_and_user_are_kept_together) ... ok
+test_group_leakage_is_rejected (test_pipeline.TestR33T042.test_group_leakage_is_rejected) ... ok
+test_invalid_ratios_are_rejected (test_pipeline.TestR33T042.test_invalid_ratios_are_rejected) ... ok
+test_missing_timestamp_is_rejected (test_pipeline.TestR33T042.test_missing_timestamp_is_rejected) ... ok
+test_nearest_centroid_assignments (test_pipeline.TestR33T042.test_nearest_centroid_assignments) ... ok
+test_non_chronological_manifest_is_rejected (test_pipeline.TestR33T042.test_non_chronological_manifest_is_rejected) ... ok
+test_none_timestamp_is_rejected (test_pipeline.TestR33T042.test_none_timestamp_is_rejected) ... ok
+test_overlapping_group_time_ranges_are_rejected (test_pipeline.TestR33T042.test_overlapping_group_time_ranges_are_rejected) ... ok
+test_overlapping_record_ids_in_manifest_are_rejected (test_pipeline.TestR33T042.test_overlapping_record_ids_in_manifest_are_rejected) ... ok
+test_split_manifest_is_deterministic (test_pipeline.TestR33T042.test_split_manifest_is_deterministic) ... ok
+test_splits_are_disjoint (test_pipeline.TestR33T042.test_splits_are_disjoint) ... ok
+test_time_series_is_chronological (test_pipeline.TestR33T042.test_time_series_is_chronological) ... ok
+test_touching_group_time_ranges_are_rejected (test_pipeline.TestR33T042.test_touching_group_time_ranges_are_rejected) ... ok
+test_unsorted_input_is_sorted_chronologically (test_pipeline.TestR33T042.test_unsorted_input_is_sorted_chronologically) ... ok
+test_user_leakage_is_rejected (test_pipeline.TestR33T042.test_user_leakage_is_rejected) ... ok
+test_write_split_manifest_writes_exact_record_ids (test_pipeline.TestR33T042.test_write_split_manifest_writes_exact_record_ids) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.001s
+
+OK
+
+# Deliberate mismatch check (temporary scratch copy changing expected [0, 0, 0, 1, 1, 1] -> [0, 0, 1, 1, 1, 1])
+exit_code=1
+FAILED (failures=1)
