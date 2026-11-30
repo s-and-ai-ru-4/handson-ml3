@@ -1,0 +1,256 @@
+{
+  "task_id": "R33-T033",
+  "environment": {
+    "python_version": "3.9.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "third_party_packages": "none (Python standard library only)"
+  },
+  "inputs": [
+    {
+      "episode_id": "ep_train_1",
+      "state": 0,
+      "action": "right",
+      "next_state": 1,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_1",
+      "state": 1,
+      "action": "right",
+      "next_state": 2,
+      "reward": 1.0,
+      "terminated": true
+    },
+    {
+      "episode_id": "ep_train_2",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_2",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_2",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_2",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_2",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_val_1",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_val_1",
+      "state": 0,
+      "action": "right",
+      "next_state": 1,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_val_1",
+      "state": 1,
+      "action": "right",
+      "next_state": 2,
+      "reward": 1.0,
+      "terminated": true
+    },
+    {
+      "episode_id": "ep_right",
+      "state": 0,
+      "action": "right",
+      "next_state": 1,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_right",
+      "state": 1,
+      "action": "right",
+      "next_state": 2,
+      "reward": 1.0,
+      "terminated": true
+    },
+    {
+      "episode_id": "ep_left_cap",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_left_cap",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_left_cap",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_left_cap",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_left_cap",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    }
+  ],
+  "expected_vs_actual": {
+    "ep_right_reward": {
+      "expected": 1.0,
+      "actual": 1.0
+    },
+    "ep_left_cap_reward": {
+      "expected": 0.0,
+      "actual": 0.0
+    },
+    "ep_left_cap_hit_step_cap": {
+      "expected": true,
+      "actual": true
+    },
+    "baseline_chosen_action": {
+      "expected": "right",
+      "actual": "right"
+    },
+    "baseline_rollout_reward": {
+      "expected": 1.0,
+      "actual": 1.0
+    }
+  },
+  "pipeline_output": {
+    "task_id": "R33-T033",
+    "seed": 42,
+    "is_synthetic_smoke_fixture": true,
+    "disclaimer": "Synthetic three-state chain pipeline verification only; not CartPole or real-world reinforcement learning performance evidence.",
+    "split_episode_ids": {
+      "train": [
+        "ep_train_1",
+        "ep_train_2"
+      ],
+      "val": [
+        "ep_val_1"
+      ],
+      "test": [
+        "ep_right",
+        "ep_left_cap"
+      ]
+    },
+    "baseline": {
+      "name": "always_right_baseline",
+      "is_naive_baseline": true,
+      "chosen_action": "right",
+      "train_action_returns": {
+        "left": 0.0,
+        "right": 1.0
+      },
+      "rollout": {
+        "actions": [
+          "right",
+          "right"
+        ],
+        "total_reward": 1.0,
+        "steps": 2,
+        "terminated": true,
+        "hit_step_cap": false,
+        "final_state": 2
+      }
+    },
+    "linear_nn_policy": {
+      "name": "linear_nn_policy",
+      "is_naive_baseline": false,
+      "weight": 0.999739,
+      "bias": 2.653336,
+      "rollout": {
+        "actions": [
+          "right",
+          "right"
+        ],
+        "total_reward": 1.0,
+        "steps": 2,
+        "terminated": true,
+        "hit_step_cap": false,
+        "final_state": 2
+      }
+    },
+    "heldout_test_fixture": {
+      "episodes": {
+        "ep_right": {
+          "actions": [
+            "right",
+            "right"
+          ],
+          "total_reward": 1.0,
+          "steps": 2,
+          "terminated": true,
+          "hit_step_cap": false,
+          "final_state": 2
+        },
+        "ep_left_cap": {
+          "actions": [
+            "left",
+            "left",
+            "left",
+            "left",
+            "left"
+          ],
+          "total_reward": 0.0,
+          "steps": 5,
+          "terminated": false,
+          "hit_step_cap": true,
+          "final_state": 0
+        }
+      },
+      "mean_reward": 0.5
+    }
+  },
+  "unittest_exit_code": 0,
+  "unittest_output": "test_baseline_uses_training_data_only_and_compares_honestly (test_pipeline.TestThreeStateChainBaseline) ... ok\ntest_chain_dynamics_right_right_and_five_left_actions (test_pipeline.TestThreeStateChainBaseline) ... ok\ntest_fixture_episodes_and_disjoint_splits (test_pipeline.TestThreeStateChainBaseline) ... ok\ntest_split_leakage_is_rejected (test_pipeline.TestThreeStateChainBaseline) ... ok\ntest_unfitted_policy_rejected_and_bad_action_rejected (test_pipeline.TestThreeStateChainBaseline) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK"
+}
