@@ -1,0 +1,87 @@
+{
+  "data_kind": "synthetic",
+  "original": [
+    {
+      "record_id": "train-black",
+      "split": "train",
+      "predicted_label": 0
+    },
+    {
+      "record_id": "train-diagonal",
+      "split": "train",
+      "predicted_label": 1
+    },
+    {
+      "record_id": "validation-black",
+      "split": "validation",
+      "predicted_label": 0
+    },
+    {
+      "record_id": "validation-diagonal",
+      "split": "validation",
+      "predicted_label": 1
+    },
+    {
+      "record_id": "test-black",
+      "split": "test",
+      "predicted_label": 0
+    },
+    {
+      "record_id": "test-diagonal",
+      "split": "test",
+      "predicted_label": 1
+    }
+  ],
+  "seeded_shuffle": [
+    {
+      "record_id": "train-diagonal",
+      "split": "train",
+      "predicted_label": 1
+    },
+    {
+      "record_id": "train-black",
+      "split": "train",
+      "predicted_label": 0
+    },
+    {
+      "record_id": "validation-diagonal",
+      "split": "validation",
+      "predicted_label": 1
+    },
+    {
+      "record_id": "test-diagonal",
+      "split": "test",
+      "predicted_label": 1
+    },
+    {
+      "record_id": "validation-black",
+      "split": "validation",
+      "predicted_label": 0
+    },
+    {
+      "record_id": "test-black",
+      "split": "test",
+      "predicted_label": 0
+    }
+  ],
+  "id_aligned_predictions_equal": true,
+  "permutations_verified": 720,
+  "negative_checks": {
+    "missing_pixels": {
+      "exception": "ValueError",
+      "message": "fixture.records[0] must have exactly these fields: group_id, label, pixels, record_id"
+    },
+    "incompatible_dimensions": {
+      "exception": "ValueError",
+      "message": "fixture.records[4].pixels must have exactly 4 rows"
+    },
+    "out_of_range_pixel": {
+      "exception": "ValueError",
+      "message": "fixture.records[2].pixels[1][2] must be an integer in [0, 255]"
+    },
+    "duplicate_record_id": {
+      "exception": "ValueError",
+      "message": "duplicate record ID 'train-black'"
+    }
+  }
+}

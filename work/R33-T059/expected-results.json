@@ -1,0 +1,54 @@
+{
+  "data_kind": "synthetic",
+  "predictions_by_record_id": {
+    "train-black": {
+      "split": "train",
+      "predicted_label": 0
+    },
+    "train-diagonal": {
+      "split": "train",
+      "predicted_label": 1
+    },
+    "validation-black": {
+      "split": "validation",
+      "predicted_label": 0
+    },
+    "validation-diagonal": {
+      "split": "validation",
+      "predicted_label": 1
+    },
+    "test-black": {
+      "split": "test",
+      "predicted_label": 0
+    },
+    "test-diagonal": {
+      "split": "test",
+      "predicted_label": 1
+    }
+  },
+  "required_order_property": "Each output follows its input order. Predictions and split names agree exactly after alignment by record ID.",
+  "permutations_expected": 720,
+  "negative_checks": {
+    "missing_pixels": {
+      "exception": "ValueError",
+      "message_contains": "must have exactly these fields"
+    },
+    "incompatible_dimensions": {
+      "exception": "ValueError",
+      "message_contains": "must have exactly 4 rows"
+    },
+    "out_of_range_pixel": {
+      "exception": "ValueError",
+      "message_contains": "must be an integer in [0, 255]"
+    },
+    "duplicate_record_id": {
+      "exception": "ValueError",
+      "message_contains": "duplicate record ID 'train-black'"
+    }
+  },
+  "test_exit_statuses": {
+    "baseline": 0,
+    "deliberate_failure": 1,
+    "restored": 0
+  }
+}
