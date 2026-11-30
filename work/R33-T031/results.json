@@ -1,0 +1,313 @@
+{
+  "task_id": "R33-T031",
+  "environment": {
+    "python_version": "3.9.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "third_party_packages": "none (Python standard library only)"
+  },
+  "inputs": {
+    "dataset_name": "r33_t031_synthetic_grayscale_smoke_fixture",
+    "is_synthetic_smoke_fixture": true,
+    "disclaimer": "Synthetic 4x4 grayscale CPU smoke fixture for tf.data schema contract verification only. Not real dataset observations and not evidence of real-world or clinical performance.",
+    "schema": [
+      "record_id",
+      "group_id",
+      "pixels",
+      "label"
+    ],
+    "split_groups": {
+      "train": [
+        "g1"
+      ],
+      "val": [
+        "g2"
+      ],
+      "test": [
+        "g3"
+      ]
+    },
+    "records": [
+      {
+        "record_id": "img_01",
+        "group_id": "g1",
+        "pixels": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "img_02",
+        "group_id": "g2",
+        "pixels": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "img_03",
+        "group_id": "g3",
+        "pixels": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "img_04",
+        "group_id": "g1",
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ]
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "img_05",
+        "group_id": "g2",
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ]
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "img_06",
+        "group_id": "g3",
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ]
+        ],
+        "label": 1
+      }
+    ]
+  },
+  "expected_vs_actual": {
+    "total_records": {
+      "expected": 6,
+      "actual": 6
+    },
+    "passed_count": {
+      "expected": 6,
+      "actual": 6
+    },
+    "failed_count": {
+      "expected": 0,
+      "actual": 0
+    },
+    "split_record_ids": {
+      "expected": {
+        "train": [
+          "img_01",
+          "img_04"
+        ],
+        "val": [
+          "img_02",
+          "img_05"
+        ],
+        "test": [
+          "img_03",
+          "img_06"
+        ]
+      },
+      "actual": {
+        "train": [
+          "img_01",
+          "img_04"
+        ],
+        "val": [
+          "img_02",
+          "img_05"
+        ],
+        "test": [
+          "img_03",
+          "img_06"
+        ]
+      }
+    }
+  },
+  "pipeline_output": {
+    "task_id": "R33-T031",
+    "seed": 42,
+    "is_synthetic_smoke_fixture": true,
+    "disclaimer": "Pipeline verification only on 6 synthetic 4x4 grayscale images; not evidence of real-world or clinical performance.",
+    "validation": {
+      "valid": true,
+      "total_records": 6,
+      "passed_count": 6,
+      "failed_count": 0,
+      "passed_record_ids": [
+        "img_01",
+        "img_02",
+        "img_03",
+        "img_04",
+        "img_05",
+        "img_06"
+      ],
+      "errors": []
+    },
+    "split_record_ids": {
+      "train": [
+        "img_01",
+        "img_04"
+      ],
+      "val": [
+        "img_02",
+        "img_05"
+      ],
+      "test": [
+        "img_03",
+        "img_06"
+      ]
+    },
+    "split_group_ids": {
+      "train": [
+        "g1"
+      ],
+      "val": [
+        "g2"
+      ],
+      "test": [
+        "g3"
+      ]
+    },
+    "train_batch_sizes": [
+      2
+    ]
+  },
+  "unittest_exit_code": 0,
+  "unittest_output": "test_duplicate_record_id_fails_with_specific_reason (test_pipeline.TestTfDataSchemaContract) ... ok\ntest_explicit_group_disjoint_train_val_test_splits_and_seeded_batching (test_pipeline.TestTfDataSchemaContract) ... ok\ntest_malformed_numeric_text_and_tensor_data_reported_without_dropping (test_pipeline.TestTfDataSchemaContract) ... ok\ntest_missing_id_fails_with_specific_reason_without_dropping_records (test_pipeline.TestTfDataSchemaContract) ... ok\ntest_valid_fixture_passes_and_matches_literal_contract (test_pipeline.TestTfDataSchemaContract) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK"
+}
