@@ -1,0 +1,84 @@
+Python virtual environment. Socket blocking verified by an audit-hook preflight.
+Bytecode cache prefix was empty and writes were disabled.
+
+Baseline
+$ python3 -m unittest discover -s course-labs/r33-t058 -p "test_*.py"
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 0.004s
+
+OK
+
+Exit status: 0
+
+Deliberately incorrect expectation
+Temporarily changed the expected report prediction for r6 from 12 to 13.
+$ python3 -m unittest discover -s course-labs/r33-t058 -p "test_*.py"
+.FF..............
+======================================================================
+FAIL: test_error_aggregates_match_details_for_multiple_reasons (test_pipeline.AnalysisTests.test_error_aggregates_match_details_for_multiple_reasons)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/handson-ml3/course-labs/r33-t058/test_pipeline.py", line 85, in test_error_aggregates_match_details_for_multiple_reasons
+    self.assertEqual(errors, [
+AssertionError: Lists differ: [{'re[168 chars]edicted': 12, 'reason_category': 'injected_prediction_offset'}] != [{'re[168 chars]edicted': 13, 'reason_category': 'injected_prediction_offset'}]
+
+First differing element 1:
+{'rec[50 chars]redicted': 12, 'reason_category': 'injected_prediction_offset'}
+{'rec[50 chars]redicted': 13, 'reason_category': 'injected_prediction_offset'}
+
+  [{'expected': 15,
+    'predicted': 9,
+    'reason_category': 'baseline_mismatch',
+    'record_id': 'r5',
+    'split': 'validation'},
+   {'expected': 11,
+-   'predicted': 12,
+?                 ^
+
++   'predicted': 13,
+?                 ^
+
+    'reason_category': 'injected_prediction_offset',
+    'record_id': 'r6',
+    'split': 'test'}]
+
+======================================================================
+FAIL: test_error_report_contains_exactly_the_injected_prediction (test_pipeline.AnalysisTests.test_error_report_contains_exactly_the_injected_prediction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/handson-ml3/course-labs/r33-t058/test_pipeline.py", line 60, in test_error_report_contains_exactly_the_injected_prediction
+    self.assertEqual(report["errors"], [EXPECTED_INJECTED_ERROR])
+AssertionError: Lists differ: [{'re[52 chars]edicted': 12, 'reason_category': 'injected_prediction_offset'}] != [{'re[52 chars]edicted': 13, 'reason_category': 'injected_prediction_offset'}]
+
+First differing element 0:
+{'rec[50 chars]redicted': 12, 'reason_category': 'injected_prediction_offset'}
+{'rec[50 chars]redicted': 13, 'reason_category': 'injected_prediction_offset'}
+
+  [{'expected': 11,
+-   'predicted': 12,
+?                 ^
+
++   'predicted': 13,
+?                 ^
+
+    'reason_category': 'injected_prediction_offset',
+    'record_id': 'r6',
+    'split': 'test'}]
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.005s
+
+FAILED (failures=2)
+
+Exit status: 1
+
+Original expectation restored
+$ python3 -m unittest discover -s course-labs/r33-t058 -p "test_*.py"
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 0.004s
+
+OK
+
+Exit status: 0

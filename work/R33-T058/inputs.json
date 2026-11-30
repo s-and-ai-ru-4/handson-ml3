@@ -1,0 +1,85 @@
+{
+  "data_kind": "synthetic",
+  "fixture": {
+    "path": "course-labs/r33-t058/fixture.json",
+    "sha256": "d7668721f862a2fbec23425653e7d9642639f115e4865c90b7abe885c9d15a9d",
+    "value": {
+      "data_kind": "synthetic",
+      "fixture_kind": "deterministic_formula",
+      "splits": {
+        "train": [
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ],
+        "validation": [
+          "r5"
+        ],
+        "test": [
+          "r6"
+        ]
+      },
+      "records": [
+        {
+          "record_id": "r1",
+          "x1": 0,
+          "x2": 1,
+          "target": 1
+        },
+        {
+          "record_id": "r2",
+          "x1": 1,
+          "x2": 1,
+          "target": 3
+        },
+        {
+          "record_id": "r3",
+          "x1": 2,
+          "x2": 1,
+          "target": 5
+        },
+        {
+          "record_id": "r4",
+          "x1": 3,
+          "x2": 1,
+          "target": 7
+        },
+        {
+          "record_id": "r5",
+          "x1": 4,
+          "x2": 1,
+          "target": 9
+        },
+        {
+          "record_id": "r6",
+          "x1": 5,
+          "x2": 1,
+          "target": 11
+        }
+      ]
+    }
+  },
+  "runs": {
+    "baseline": {
+      "inject_error": false
+    },
+    "injected": {
+      "inject_error": true
+    }
+  },
+  "negative_checks": {
+    "invalid_intercept_feature": {
+      "record_id": "r1",
+      "update": {
+        "x2": 0
+      }
+    },
+    "overlapping_split": {
+      "split": "test",
+      "record_ids": [
+        "r5"
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "data_kind": "synthetic",
+  "baseline": {
+    "data_kind": "synthetic",
+    "model": {
+      "slope": "2",
+      "intercept": "1"
+    },
+    "predictions": [
+      {
+        "record_id": "r1",
+        "split": "train",
+        "expected": 1,
+        "predicted": 1
+      },
+      {
+        "record_id": "r2",
+        "split": "train",
+        "expected": 3,
+        "predicted": 3
+      },
+      {
+        "record_id": "r3",
+        "split": "train",
+        "expected": 5,
+        "predicted": 5
+      },
+      {
+        "record_id": "r4",
+        "split": "train",
+        "expected": 7,
+        "predicted": 7
+      },
+      {
+        "record_id": "r5",
+        "split": "validation",
+        "expected": 9,
+        "predicted": 9
+      },
+      {
+        "record_id": "r6",
+        "split": "test",
+        "expected": 11,
+        "predicted": 11
+      }
+    ],
+    "report": {
+      "evaluated_count": 6,
+      "correct_count": 6,
+      "error_count": 0,
+      "error_counts_by_split": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "error_counts_by_reason": {},
+      "errors": []
+    }
+  },
+  "injected": {
+    "model": {
+      "slope": "2",
+      "intercept": "1"
+    },
+    "predictions": [
+      {
+        "record_id": "r1",
+        "split": "train",
+        "expected": 1,
+        "predicted": 1
+      },
+      {
+        "record_id": "r2",
+        "split": "train",
+        "expected": 3,
+        "predicted": 3
+      },
+      {
+        "record_id": "r3",
+        "split": "train",
+        "expected": 5,
+        "predicted": 5
+      },
+      {
+        "record_id": "r4",
+        "split": "train",
+        "expected": 7,
+        "predicted": 7
+      },
+      {
+        "record_id": "r5",
+        "split": "validation",
+        "expected": 9,
+        "predicted": 9
+      },
+      {
+        "record_id": "r6",
+        "split": "test",
+        "expected": 11,
+        "predicted": 12
+      }
+    ],
+    "report_file": "error-report.json"
+  },
+  "negative_checks": {
+    "invalid_intercept_feature": {
+      "exception": "ValueError",
+      "message": "fixture.records[0].x2 must be 1 for the intercept feature"
+    },
+    "overlapping_split": {
+      "exception": "ValueError",
+      "message": "record ID 'r5' appears more than once in fixture.splits"
+    }
+  }
+}

@@ -58,6 +58,12 @@ Finally, start Jupyter:
 
 If you need further instructions, read the [detailed installation instructions](INSTALL.md).
 
+### Course lab
+
+[R33-T058](course-labs/r33-t058/README.md) accompanies Chapter 1's
+“Generating the data and figures — please skip” section and shows how to report
+an error in a synthetic regression pipeline.
+
 # FAQ
 
 **Which Python version should I use?**
