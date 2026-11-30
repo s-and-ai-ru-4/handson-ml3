@@ -1,0 +1,36 @@
+{
+  "test_rl_metrics": {
+    "mean_episode_return": 0.5,
+    "mean_discounted_return": 0.45,
+    "terminal_success_rate": 0.5,
+    "mean_step_reward": 0.14285714285714285,
+    "episodes": {
+      "ep_test_right": {
+        "steps": 2,
+        "total_return": 1.0,
+        "discounted_return": 0.9,
+        "terminated": true
+      },
+      "ep_test_left": {
+        "steps": 5,
+        "total_return": 0.0,
+        "discounted_return": 0.0,
+        "terminated": false
+      }
+    }
+  },
+  "independent_crosscheck_matches": true,
+  "canonical_examples": {
+    "classification": {
+      "precision": 0.5,
+      "recall": 0.5
+    },
+    "regression_mae": 0.6666666666666666,
+    "ch18_discount": [
+      -22.0,
+      -40.0,
+      -50.0
+    ]
+  },
+  "all_expected_results_match": true
+}

@@ -1,0 +1,15 @@
+$ python3 -m unittest discover -s course-labs/r33-t044 -p "test_*.py" -v
+exit_code=0
+test_disjoint_episode_splits_and_leakage_rejection (test_pipeline.TestR33T044.test_disjoint_episode_splits_and_leakage_rejection) ... ok
+test_rl_metrics_and_independent_crosscheck_agree (test_pipeline.TestR33T044.test_rl_metrics_and_independent_crosscheck_agree) ... ok
+test_three_state_chain_dynamics_and_fixture_schema (test_pipeline.TestR33T044.test_three_state_chain_dynamics_and_fixture_schema) ... ok
+test_zero_denominator_policies_and_canonical_examples (test_pipeline.TestR33T044.test_zero_denominator_policies_and_canonical_examples) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+
+# Deliberate mismatch check (temporary scratch copy changing expected mean_episode_return 0.5 -> 0.99)
+exit_code=1
+FAILED (failures=1)
