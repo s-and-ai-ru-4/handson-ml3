@@ -1,0 +1,297 @@
+{
+  "task_id": "R33-T050",
+  "note": "Evidence directory for coursework verification; remove work/R33-T050/ before any later upstream PR.",
+  "tool_versions": {
+    "python": "3.9.6",
+    "stdlib_only": true,
+    "numpy": null,
+    "tensorflow": null
+  },
+  "inputs": {
+    "fixture": {
+      "dataset_name": "r33_t050_synthetic_4x4_grayscale_smoke_fixture",
+      "is_synthetic_smoke_fixture": true,
+      "disclaimer": "Synthetic 4x4 grayscale CPU smoke fixture for bounded input-pipeline and training/inference smoke testing only. Not real dataset observations or evidence of real-world or clinical performance.",
+      "schema": [
+        "record_id",
+        "group_id",
+        "pixels",
+        "label"
+      ],
+      "split_groups": {
+        "train": [
+          "g1"
+        ],
+        "val": [
+          "g2"
+        ],
+        "test": [
+          "g3"
+        ]
+      },
+      "records": [
+        {
+          "record_id": "img_01",
+          "group_id": "g1",
+          "pixels": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "img_02",
+          "group_id": "g2",
+          "pixels": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "img_03",
+          "group_id": "g3",
+          "pixels": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "img_04",
+          "group_id": "g1",
+          "pixels": [
+            [
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              255,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              255,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "record_id": "img_05",
+          "group_id": "g2",
+          "pixels": [
+            [
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              255,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              255,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "record_id": "img_06",
+          "group_id": "g3",
+          "pixels": [
+            [
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              255,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              255,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ]
+          ],
+          "label": 1
+        }
+      ]
+    },
+    "smoke_bounds": {
+      "max_samples": 32,
+      "max_epochs": 1,
+      "max_steps": 20,
+      "seed": 42
+    }
+  },
+  "expected_vs_actual": {
+    "expected_step_count": 2,
+    "actual_step_count": 2,
+    "expected_prediction_shape": [
+      2
+    ],
+    "actual_val_shape": [
+      2
+    ],
+    "actual_test_shape": [
+      2
+    ],
+    "all_outputs_finite": true,
+    "deliberate_failure_exit_code": 1
+  },
+  "run_output": {
+    "is_synthetic_pipeline_verification": true,
+    "disclaimer": "Synthetic 4x4 grayscale CPU smoke fixture for bounded input-pipeline interface verification only; not real dataset observations or evidence of real-world or clinical performance.",
+    "python_version": "3.9.6",
+    "seed": 42,
+    "total_samples": 6,
+    "epoch_count": 1,
+    "step_count": 2,
+    "step_losses": [
+      0.6931471805599453,
+      0.8259394198788435
+    ],
+    "final_loss": 0.8259394198788435,
+    "all_outputs_finite": true,
+    "requires_gpu_or_credentials": false,
+    "evaluations": {
+      "val": {
+        "record_ids": [
+          "img_02",
+          "img_05"
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "model_probabilities": [
+          0.49222856329026266,
+          0.7249025332609502
+        ],
+        "constant_baseline_probabilities": [
+          0.5,
+          0.5
+        ],
+        "constant_baseline_is_naive": true
+      },
+      "test": {
+        "record_ids": [
+          "img_03",
+          "img_06"
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "model_probabilities": [
+          0.49222856329026266,
+          0.7249025332609502
+        ],
+        "constant_baseline_probabilities": [
+          0.5,
+          0.5
+        ],
+        "constant_baseline_is_naive": true
+      }
+    }
+  }
+}
