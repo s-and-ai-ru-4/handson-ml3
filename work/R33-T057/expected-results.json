@@ -1,0 +1,56 @@
+{
+  "reconstruction": {
+    "split_record_ids": {
+      "train": [
+        "train-black",
+        "train-diagonal"
+      ],
+      "validation": [
+        "validation-black",
+        "validation-diagonal"
+      ],
+      "test": [
+        "test-black",
+        "test-diagonal"
+      ]
+    },
+    "predicted_labels": {
+      "train-black": 0,
+      "train-diagonal": 1,
+      "validation-black": 0,
+      "validation-diagonal": 1,
+      "test-black": 0,
+      "test-diagonal": 1
+    },
+    "classifier": {
+      "feature": [2, 2],
+      "midpoint": "255/2",
+      "bright_label": 1,
+      "midpoint_tie_label": 0
+    }
+  },
+  "reload_requirement": "Identical split membership, record order, classifier parameters and predictions.",
+  "negative_checks": {
+    "unknown_field": {
+      "exception": "ValueError",
+      "message_contains": "config must have exactly these fields"
+    },
+    "unsupported_schema_version": {
+      "exception": "ValueError",
+      "message_contains": "unsupported config.schema_version"
+    },
+    "overlapping_groups": {
+      "exception": "ValueError",
+      "message_contains": "group IDs occur in multiple splits"
+    },
+    "incompatible_prediction_shape": {
+      "exception": "ValueError",
+      "message_contains": "input pixels must have 4 rows"
+    }
+  },
+  "test_exit_statuses": {
+    "baseline": 0,
+    "deliberate_failure": 1,
+    "restored": 0
+  }
+}

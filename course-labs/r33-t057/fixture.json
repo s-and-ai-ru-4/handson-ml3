@@ -1,0 +1,76 @@
+{
+  "data_kind": "synthetic",
+  "group_ids": [
+    "train-group",
+    "validation-group",
+    "test-group"
+  ],
+  "records": [
+    {
+      "record_id": "train-black",
+      "group_id": "train-group",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "train-diagonal",
+      "group_id": "train-group",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "validation-black",
+      "group_id": "validation-group",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "validation-diagonal",
+      "group_id": "validation-group",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "test-black",
+      "group_id": "test-group",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "test-diagonal",
+      "group_id": "test-group",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    }
+  ]
+}

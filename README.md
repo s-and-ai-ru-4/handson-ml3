@@ -58,6 +58,11 @@ Finally, start Jupyter:
 
 If you need further instructions, read the [detailed installation instructions](INSTALL.md).
 
+### Course lab
+
+[R33-T057](course-labs/r33-t057/README.md) accompanies Chapter 13's Using the
+Dataset with Keras section and demonstrates reproducible configuration on synthetic images.
+
 # FAQ
 
 **Which Python version should I use?**

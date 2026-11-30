@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "random_seed": 42,
+  "input_shape": [
+    4,
+    4
+  ],
+  "feature_order": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "split_ids": {
+    "train": [
+      "train-group"
+    ],
+    "validation": [
+      "validation-group"
+    ],
+    "test": [
+      "test-group"
+    ]
+  },
+  "algorithm": {
+    "name": "max_mean_gap",
+    "min_mean_gap": 1,
+    "midpoint_tie_label": 0
+  }
+}
