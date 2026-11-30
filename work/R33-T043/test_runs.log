@@ -1,0 +1,16 @@
+$ python3 -m unittest discover -s course-labs/r33-t043 -p "test_*.py" -v
+exit_code=0
+test_baseline_comparison_is_deterministic_with_fixed_seed (test_pipeline.TestR33T043.test_baseline_comparison_is_deterministic_with_fixed_seed) ... ok
+test_explicit_group_disjoint_splits (test_pipeline.TestR33T043.test_explicit_group_disjoint_splits) ... ok
+test_failure_cases_and_leakage_are_rejected (test_pipeline.TestR33T043.test_failure_cases_and_leakage_are_rejected) ... ok
+test_majority_baseline_uses_only_train_and_evaluates_held_out (test_pipeline.TestR33T043.test_majority_baseline_uses_only_train_and_evaluates_held_out) ... ok
+test_synthetic_fixture_schema_and_pixels (test_pipeline.TestR33T043.test_synthetic_fixture_schema_and_pixels) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK
+
+# Deliberate mismatch check (temporary scratch copy changing expected test_preds [0, 0] -> [1, 1])
+exit_code=1
+FAILED (failures=1)
