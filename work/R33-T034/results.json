@@ -1,0 +1,279 @@
+{
+  "task_id": "R33-T034",
+  "environment": {
+    "python_version": "3.9.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "third_party_packages": "none (Python standard library only)"
+  },
+  "inputs": [
+    {
+      "record_id": "t1",
+      "text": "red apple",
+      "label": 1
+    },
+    {
+      "record_id": "t2",
+      "text": "green apple",
+      "label": 1
+    },
+    {
+      "record_id": "t3",
+      "text": "blue sky",
+      "label": 0
+    },
+    {
+      "record_id": "t4",
+      "text": "dark sky",
+      "label": 0
+    },
+    {
+      "record_id": "t5",
+      "text": "red fruit",
+      "label": 1
+    },
+    {
+      "record_id": "t6",
+      "text": "blue cloud",
+      "label": 0
+    }
+  ],
+  "expected_vs_actual": {
+    "canonical_cls_precision": {
+      "expected": 0.5,
+      "actual": 0.5
+    },
+    "canonical_cls_recall": {
+      "expected": 0.5,
+      "actual": 0.5
+    },
+    "canonical_reg_mae": {
+      "expected": 0.6666666666666666,
+      "actual": 0.6666666666666666
+    },
+    "test_f1_macro": {
+      "expected": 1.0,
+      "actual": 1.0
+    }
+  },
+  "pipeline_output": {
+    "task_id": "R33-T034",
+    "seed": 42,
+    "is_synthetic_smoke_fixture": true,
+    "disclaimer": "Fictional 6-record text fixture for evaluation metric verification only; not a real Shakespeare corpus or real-world performance evidence.",
+    "split_record_ids": {
+      "train": [
+        "t1",
+        "t3"
+      ],
+      "val": [
+        "t2",
+        "t4"
+      ],
+      "test": [
+        "t5",
+        "t6"
+      ]
+    },
+    "canonical_classification_check": {
+      "y_true": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y_pred": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "binary": {
+        "averaging": "binary",
+        "positive_label": 1,
+        "zero_division_policy": 0.0,
+        "counts": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "tn": 1
+        },
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.5,
+        "zero_denominator_flags": {
+          "precision": false,
+          "recall": false,
+          "f1": false
+        }
+      },
+      "cross_check": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.5
+      }
+    },
+    "canonical_regression_mae_check": {
+      "y_true": [
+        1,
+        2,
+        3
+      ],
+      "y_pred": [
+        1,
+        3,
+        2
+      ],
+      "mae": 0.6666666666666666
+    },
+    "val_metrics_binary": {
+      "averaging": "binary",
+      "positive_label": 1,
+      "zero_division_policy": 0.0,
+      "counts": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "zero_denominator_flags": {
+        "precision": false,
+        "recall": false,
+        "f1": false
+      }
+    },
+    "val_metrics_macro": {
+      "averaging": "macro",
+      "labels": [
+        0,
+        1
+      ],
+      "zero_division_policy": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "per_class": {
+        "0": {
+          "averaging": "binary",
+          "positive_label": 0,
+          "zero_division_policy": 0.0,
+          "counts": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 1
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "zero_denominator_flags": {
+            "precision": false,
+            "recall": false,
+            "f1": false
+          }
+        },
+        "1": {
+          "averaging": "binary",
+          "positive_label": 1,
+          "zero_division_policy": 0.0,
+          "counts": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 1
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "zero_denominator_flags": {
+            "precision": false,
+            "recall": false,
+            "f1": false
+          }
+        }
+      }
+    },
+    "test_metrics_binary": {
+      "averaging": "binary",
+      "positive_label": 1,
+      "zero_division_policy": 0.0,
+      "counts": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "zero_denominator_flags": {
+        "precision": false,
+        "recall": false,
+        "f1": false
+      }
+    },
+    "test_metrics_macro": {
+      "averaging": "macro",
+      "labels": [
+        0,
+        1
+      ],
+      "zero_division_policy": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "per_class": {
+        "0": {
+          "averaging": "binary",
+          "positive_label": 0,
+          "zero_division_policy": 0.0,
+          "counts": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 1
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "zero_denominator_flags": {
+            "precision": false,
+            "recall": false,
+            "f1": false
+          }
+        },
+        "1": {
+          "averaging": "binary",
+          "positive_label": 1,
+          "zero_division_policy": 0.0,
+          "counts": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 1
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "zero_denominator_flags": {
+            "precision": false,
+            "recall": false,
+            "f1": false
+          }
+        }
+      }
+    }
+  },
+  "unittest_exit_code": 0,
+  "unittest_output": "test_canonical_classification_and_regression_metric_examples (test_pipeline.TestNlpMetricVerification) ... ok\ntest_disjoint_splits_and_heldout_fixture_evaluation (test_pipeline.TestNlpMetricVerification) ... ok\ntest_fixture_contract_matches_literal_records (test_pipeline.TestNlpMetricVerification) ... ok\ntest_zero_denominator_and_averaging_behavior (test_pipeline.TestNlpMetricVerification) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK"
+}
