@@ -1,0 +1,137 @@
+{
+  "data_kind": "synthetic",
+  "fixture": {
+    "path": "course-labs/r33-t060/fixture.json",
+    "sha256": "25de81dd36fe17cea1ab3521ec1b70215f056ab371897f20c7001e2fbef06705",
+    "value": {
+      "data_kind": "synthetic",
+      "splits": {
+        "train": [
+          "train-group"
+        ],
+        "validation": [
+          "validation-group"
+        ],
+        "test": [
+          "test-group"
+        ]
+      },
+      "records": [
+        {
+          "record_id": "train-black",
+          "group_id": "train-group",
+          "pixels": [
+            [0, 0, 0, 0],
+            [0, 0, 0, 0],
+            [0, 0, 0, 0],
+            [0, 0, 0, 0]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "train-diagonal",
+          "group_id": "train-group",
+          "pixels": [
+            [255, 0, 0, 0],
+            [0, 255, 0, 0],
+            [0, 0, 255, 0],
+            [0, 0, 0, 255]
+          ],
+          "label": 1
+        },
+        {
+          "record_id": "validation-black",
+          "group_id": "validation-group",
+          "pixels": [
+            [0, 0, 0, 0],
+            [0, 0, 0, 0],
+            [0, 0, 0, 0],
+            [0, 0, 0, 0]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "validation-diagonal",
+          "group_id": "validation-group",
+          "pixels": [
+            [255, 0, 0, 0],
+            [0, 255, 0, 0],
+            [0, 0, 255, 0],
+            [0, 0, 0, 255]
+          ],
+          "label": 1
+        },
+        {
+          "record_id": "test-black",
+          "group_id": "test-group",
+          "pixels": [
+            [0, 0, 0, 0],
+            [0, 0, 0, 0],
+            [0, 0, 0, 0],
+            [0, 0, 0, 0]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "test-diagonal",
+          "group_id": "test-group",
+          "pixels": [
+            [255, 0, 0, 0],
+            [0, 255, 0, 0],
+            [0, 0, 255, 0],
+            [0, 0, 0, 255]
+          ],
+          "label": 1
+        }
+      ]
+    }
+  },
+  "precision_probe_pixels": [
+    [0, 1, 128, 255],
+    [0, 0, 0, 0],
+    [0, 0, 0, 0],
+    [0, 0, 0, 0]
+  ],
+  "statelessness": {
+    "probe_pixels": [
+      [128, 128, 128, 128],
+      [128, 128, 128, 128],
+      [128, 128, 128, 128],
+      [128, 128, 128, 128]
+    ],
+    "held_out_shuffle_seed": 42,
+    "held_out_call_order": [
+      "test-black",
+      "validation-diagonal",
+      "test-diagonal",
+      "validation-black"
+    ],
+    "unsupported_keyword_argument": {
+      "fit": true
+    }
+  },
+  "negative_checks": {
+    "incompatible_dimensions": {
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ]
+    },
+    "out_of_range_pixel": {
+      "pixels": [
+        [256, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ]
+    },
+    "split_contamination": {
+      "replace_split": "test",
+      "group_ids": [
+        "test-group",
+        "train-group"
+      ]
+    }
+  }
+}

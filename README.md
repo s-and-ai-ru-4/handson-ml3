@@ -58,6 +58,12 @@ Finally, start Jupyter:
 
 If you need further instructions, read the [detailed installation instructions](INSTALL.md).
 
+### Course lab
+
+[R33-T060](course-labs/r33-t060/README.md) accompanies Chapter 19's
+“Querying TF Serving through the REST API” section and checks the image
+preprocessing contract on synthetic data.
+
 # FAQ
 
 **Which Python version should I use?**

@@ -1,0 +1,132 @@
+Python virtual environment. Socket blocking verified by an audit-hook preflight.
+Bytecode cache prefix was empty and writes were disabled.
+
+Baseline
+$ python3 -m unittest discover -s course-labs/r33-t060 -p "test_*.py"
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 0.009s
+
+OK
+
+Exit status: 0
+
+Deliberately incorrect expectation
+Temporarily changed the expected normalized white pixel from 1.0 to 0.0.
+$ python3 -m unittest discover -s course-labs/r33-t060 -p "test_*.py"
+..FFF..............
+======================================================================
+FAIL: test_fixture_outputs_have_expected_values_and_preserve_metadata (test_pipeline.TransformTests.test_fixture_outputs_have_expected_values_and_preserve_metadata) (record='train-diagonal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/handson-ml3/course-labs/r33-t060/test_pipeline.py", line 61, in test_fixture_outputs_have_expected_values_and_preserve_metadata
+    self.assertEqual(row["image"].tolist(), expected)
+AssertionError: Lists differ: [[[1.0], [0.0], [0.0], [0.0]], [[0.0], [1.0][71 chars].0]]] != [[[0.0], [0.0], [0.0], [0.0]], [[0.0], [0.0][71 chars].0]]]
+
+First differing element 0:
+[[1.0], [0.0], [0.0], [0.0]]
+[[0.0], [0.0], [0.0], [0.0]]
+
+- [[[1.0], [0.0], [0.0], [0.0]],
+?   -------
+
++ [[[0.0], [0.0], [0.0], [0.0]],
+?                +++++++
+
+-  [[0.0], [1.0], [0.0], [0.0]],
+-  [[0.0], [0.0], [1.0], [0.0]],
+?                  ^
+
++  [[0.0], [0.0], [0.0], [0.0]],
+?                  ^
+
++  [[0.0], [0.0], [0.0], [0.0]],
+-  [[0.0], [0.0], [0.0], [1.0]]]
+?                         ^
+
++  [[0.0], [0.0], [0.0], [0.0]]]
+?                         ^
+
+
+======================================================================
+FAIL: test_fixture_outputs_have_expected_values_and_preserve_metadata (test_pipeline.TransformTests.test_fixture_outputs_have_expected_values_and_preserve_metadata) (record='validation-diagonal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/handson-ml3/course-labs/r33-t060/test_pipeline.py", line 61, in test_fixture_outputs_have_expected_values_and_preserve_metadata
+    self.assertEqual(row["image"].tolist(), expected)
+AssertionError: Lists differ: [[[1.0], [0.0], [0.0], [0.0]], [[0.0], [1.0][71 chars].0]]] != [[[0.0], [0.0], [0.0], [0.0]], [[0.0], [0.0][71 chars].0]]]
+
+First differing element 0:
+[[1.0], [0.0], [0.0], [0.0]]
+[[0.0], [0.0], [0.0], [0.0]]
+
+- [[[1.0], [0.0], [0.0], [0.0]],
+?   -------
+
++ [[[0.0], [0.0], [0.0], [0.0]],
+?                +++++++
+
+-  [[0.0], [1.0], [0.0], [0.0]],
+-  [[0.0], [0.0], [1.0], [0.0]],
+?                  ^
+
++  [[0.0], [0.0], [0.0], [0.0]],
+?                  ^
+
++  [[0.0], [0.0], [0.0], [0.0]],
+-  [[0.0], [0.0], [0.0], [1.0]]]
+?                         ^
+
++  [[0.0], [0.0], [0.0], [0.0]]]
+?                         ^
+
+
+======================================================================
+FAIL: test_fixture_outputs_have_expected_values_and_preserve_metadata (test_pipeline.TransformTests.test_fixture_outputs_have_expected_values_and_preserve_metadata) (record='test-diagonal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/handson-ml3/course-labs/r33-t060/test_pipeline.py", line 61, in test_fixture_outputs_have_expected_values_and_preserve_metadata
+    self.assertEqual(row["image"].tolist(), expected)
+AssertionError: Lists differ: [[[1.0], [0.0], [0.0], [0.0]], [[0.0], [1.0][71 chars].0]]] != [[[0.0], [0.0], [0.0], [0.0]], [[0.0], [0.0][71 chars].0]]]
+
+First differing element 0:
+[[1.0], [0.0], [0.0], [0.0]]
+[[0.0], [0.0], [0.0], [0.0]]
+
+- [[[1.0], [0.0], [0.0], [0.0]],
+?   -------
+
++ [[[0.0], [0.0], [0.0], [0.0]],
+?                +++++++
+
+-  [[0.0], [1.0], [0.0], [0.0]],
+-  [[0.0], [0.0], [1.0], [0.0]],
+?                  ^
+
++  [[0.0], [0.0], [0.0], [0.0]],
+?                  ^
+
++  [[0.0], [0.0], [0.0], [0.0]],
+-  [[0.0], [0.0], [0.0], [1.0]]]
+?                         ^
+
++  [[0.0], [0.0], [0.0], [0.0]]]
+?                         ^
+
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.009s
+
+FAILED (failures=3)
+
+Exit status: 1
+
+Original expectation restored
+$ python3 -m unittest discover -s course-labs/r33-t060 -p "test_*.py"
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 0.006s
+
+OK
+
+Exit status: 0

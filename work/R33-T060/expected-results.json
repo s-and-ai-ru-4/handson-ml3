@@ -1,0 +1,83 @@
+{
+  "data_kind": "synthetic",
+  "binary32_output_contract": {
+    "buffer_format": "f",
+    "itemsize_bytes": 4,
+    "shape": [
+      4,
+      4,
+      1
+    ],
+    "strides_bytes": [
+      16,
+      4,
+      4
+    ],
+    "nbytes": 64,
+    "read_only": true
+  },
+  "channel_last_values_by_label": {
+    "0": [
+      [[0.0], [0.0], [0.0], [0.0]],
+      [[0.0], [0.0], [0.0], [0.0]],
+      [[0.0], [0.0], [0.0], [0.0]],
+      [[0.0], [0.0], [0.0], [0.0]]
+    ],
+    "1": [
+      [[1.0], [0.0], [0.0], [0.0]],
+      [[0.0], [1.0], [0.0], [0.0]],
+      [[0.0], [0.0], [1.0], [0.0]],
+      [[0.0], [0.0], [0.0], [1.0]]
+    ]
+  },
+  "record_ids_by_split": {
+    "train": [
+      "train-black",
+      "train-diagonal"
+    ],
+    "validation": [
+      "validation-black",
+      "validation-diagonal"
+    ],
+    "test": [
+      "test-black",
+      "test-diagonal"
+    ]
+  },
+  "precision_probe": {
+    "first_row_values": [[0.0], [0.003921568859368563], [0.501960813999176], [1.0]],
+    "first_row_binary32_bits": [
+      "0x00000000",
+      "0x3b808081",
+      "0x3f008081",
+      "0x3f800000"
+    ]
+  },
+  "statelessness": {
+    "transform_parameters": [
+      "pixels"
+    ],
+    "probe_bitwise_equal_after_held_out_calls": true,
+    "fit_keyword_rejected": true
+  },
+  "negative_checks": {
+    "incompatible_dimensions": {
+      "exception": "ValueError",
+      "message_contains": "must have exactly 4 rows"
+    },
+    "out_of_range_pixel": {
+      "exception": "ValueError",
+      "message_contains": "must be an integer in [0, 255]"
+    },
+    "split_contamination": {
+      "exception": "ValueError",
+      "message_contains": "group ID 'train-group' is declared more than once (train, test)"
+    }
+  },
+  "transforms_before_contamination_rejection": 0,
+  "test_exit_statuses": {
+    "baseline": 0,
+    "deliberate_failure": 1,
+    "restored": 0
+  }
+}
