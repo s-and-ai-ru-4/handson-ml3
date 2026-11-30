@@ -1,0 +1,300 @@
+{
+  "task_id": "R33-T047",
+  "note": "Evidence directory for coursework verification; remove work/R33-T047/ before any later upstream PR.",
+  "tool_versions": {
+    "python": "3.9.6",
+    "stdlib_only": true,
+    "numpy": null,
+    "tensorflow": null
+  },
+  "inputs": {
+    "fixture": {
+      "dataset_name": "r33_t047_synthetic_4x4_grayscale_smoke_fixture",
+      "is_synthetic_smoke_fixture": true,
+      "disclaimer": "Synthetic 4x4 grayscale CPU smoke fixture for saved-model interface verification only. Not observations from Fashion-MNIST or any real-world/clinical dataset.",
+      "schema": [
+        "record_id",
+        "group_id",
+        "pixels",
+        "label"
+      ],
+      "split_groups": {
+        "train": [
+          "g1"
+        ],
+        "val": [
+          "g2"
+        ],
+        "test": [
+          "g3"
+        ]
+      },
+      "records": [
+        {
+          "record_id": "img_01",
+          "group_id": "g1",
+          "pixels": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "img_02",
+          "group_id": "g2",
+          "pixels": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "img_03",
+          "group_id": "g3",
+          "pixels": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "record_id": "img_04",
+          "group_id": "g1",
+          "pixels": [
+            [
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              255,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              255,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "record_id": "img_05",
+          "group_id": "g2",
+          "pixels": [
+            [
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              255,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              255,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "record_id": "img_06",
+          "group_id": "g3",
+          "pixels": [
+            [
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              255,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              255,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ]
+          ],
+          "label": 1
+        }
+      ]
+    }
+  },
+  "expected_vs_actual": {
+    "expected_test_labels": [
+      0,
+      1
+    ],
+    "actual_test_predictions": [
+      {
+        "record_id": "img_03",
+        "probability": 0.25378793657816884,
+        "predicted_label": 0
+      },
+      {
+        "record_id": "img_06",
+        "probability": 0.834303237599762,
+        "predicted_label": 1
+      }
+    ],
+    "deliberate_failure_exit_code": 1
+  },
+  "run_output": {
+    "is_synthetic_pipeline_verification": true,
+    "disclaimer": "Synthetic 4x4 grayscale CPU smoke fixture for saved-model interface verification only; not observations from Fashion-MNIST or any real-world/clinical dataset.",
+    "python_version": "3.9.6",
+    "bundle_schema_version": "1.0.0",
+    "model_type": "reused_pretrained_linear_head",
+    "split_ids": {
+      "train": [
+        "img_01",
+        "img_04"
+      ],
+      "val": [
+        "img_02",
+        "img_05"
+      ],
+      "test": [
+        "img_03",
+        "img_06"
+      ]
+    },
+    "predictions": {
+      "train": [
+        {
+          "record_id": "img_01",
+          "probability": 0.25378793657816884,
+          "predicted_label": 0
+        },
+        {
+          "record_id": "img_04",
+          "probability": 0.834303237599762,
+          "predicted_label": 1
+        }
+      ],
+      "val": [
+        {
+          "record_id": "img_02",
+          "probability": 0.25378793657816884,
+          "predicted_label": 0
+        },
+        {
+          "record_id": "img_05",
+          "probability": 0.834303237599762,
+          "predicted_label": 1
+        }
+      ],
+      "test": [
+        {
+          "record_id": "img_03",
+          "probability": 0.25378793657816884,
+          "predicted_label": 0
+        },
+        {
+          "record_id": "img_06",
+          "probability": 0.834303237599762,
+          "predicted_label": 1
+        }
+      ]
+    }
+  }
+}
