@@ -1,0 +1,222 @@
+{
+  "data_kind": "synthetic",
+  "fixture": {
+    "path": "course-labs/r33-t056/fixture.json",
+    "sha256": "25de81dd36fe17cea1ab3521ec1b70215f056ab371897f20c7001e2fbef06705"
+  },
+  "model": {
+    "path": "course-labs/r33-t056/model.json",
+    "sha256": "c8b4a8f6edaf583f3e77c5ebee91f3de03a30a2b11be994a9479d04299bd6e29"
+  },
+  "splits": {
+    "train": [
+      "train-group"
+    ],
+    "validation": [
+      "validation-group"
+    ],
+    "test": [
+      "test-group"
+    ]
+  },
+  "requests": [
+    {
+      "record_id": "train-black",
+      "group_id": "train-group",
+      "split": "train",
+      "request": {
+        "pixels": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "train-diagonal",
+      "group_id": "train-group",
+      "split": "train",
+      "request": {
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "validation-black",
+      "group_id": "validation-group",
+      "split": "validation",
+      "request": {
+        "pixels": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "validation-diagonal",
+      "group_id": "validation-group",
+      "split": "validation",
+      "request": {
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "test-black",
+      "group_id": "test-group",
+      "split": "test",
+      "request": {
+        "pixels": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "test-diagonal",
+      "group_id": "test-group",
+      "split": "test",
+      "request": {
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -58,6 +58,11 @@ Finally, start Jupyter:
 
 If you need further instructions, read the [detailed installation instructions](INSTALL.md).
 
+### Course lab
+
+[R33-T056](course-labs/r33-t056/README.md) accompanies Chapter 17's Variational
+Autoencoder section and demonstrates a saved prediction pipeline on synthetic images.
+
 # FAQ
 
 **Which Python version should I use?**

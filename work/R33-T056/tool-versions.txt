@@ -1,0 +1,6 @@
+Python 3.12.14
+Implementation: CPython
+Platform: Linux x86_64
+git version 2.56.1
+Environment: Python virtual environment
+Lab dependencies: Python standard library only

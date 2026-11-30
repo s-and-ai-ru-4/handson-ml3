@@ -1,0 +1,90 @@
+{
+  "maximum_absolute_score_difference_after_reload": 0.0,
+  "saved_file_matches_checked_in_model_byte_for_byte": true,
+  "predictions_by_record_id": {
+    "train-black": {
+      "before_save": {
+        "label": 0,
+        "score": -0.25
+      },
+      "after_reload": {
+        "label": 0,
+        "score": -0.25
+      },
+      "checked_in_model": {
+        "label": 0,
+        "score": -0.25
+      }
+    },
+    "train-diagonal": {
+      "before_save": {
+        "label": 1,
+        "score": 0.25
+      },
+      "after_reload": {
+        "label": 1,
+        "score": 0.25
+      },
+      "checked_in_model": {
+        "label": 1,
+        "score": 0.25
+      }
+    },
+    "validation-black": {
+      "before_save": {
+        "label": 0,
+        "score": -0.25
+      },
+      "after_reload": {
+        "label": 0,
+        "score": -0.25
+      },
+      "checked_in_model": {
+        "label": 0,
+        "score": -0.25
+      }
+    },
+    "validation-diagonal": {
+      "before_save": {
+        "label": 1,
+        "score": 0.25
+      },
+      "after_reload": {
+        "label": 1,
+        "score": 0.25
+      },
+      "checked_in_model": {
+        "label": 1,
+        "score": 0.25
+      }
+    },
+    "test-black": {
+      "before_save": {
+        "label": 0,
+        "score": -0.25
+      },
+      "after_reload": {
+        "label": 0,
+        "score": -0.25
+      },
+      "checked_in_model": {
+        "label": 0,
+        "score": -0.25
+      }
+    },
+    "test-diagonal": {
+      "before_save": {
+        "label": 1,
+        "score": 0.25
+      },
+      "after_reload": {
+        "label": 1,
+        "score": 0.25
+      },
+      "checked_in_model": {
+        "label": 1,
+        "score": 0.25
+      }
+    }
+  }
+}
