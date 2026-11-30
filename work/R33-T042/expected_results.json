@@ -1,0 +1,24 @@
+{
+  "split_manifest": {
+    "train": [
+      "P4",
+      "P2",
+      "P3"
+    ],
+    "validation": [
+      "P5",
+      "P1"
+    ],
+    "test": [
+      "P6"
+    ]
+  },
+  "centroid_assignments": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ]
+}
