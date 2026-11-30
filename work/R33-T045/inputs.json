@@ -1,0 +1,209 @@
+{
+  "dataset_name": "synthetic-4x4-grayscale-r33-t045",
+  "is_synthetic": true,
+  "schema": [
+    "record_id",
+    "group_id",
+    "pixels",
+    "label"
+  ],
+  "split_groups": {
+    "train": [
+      "g_train"
+    ],
+    "validation": [
+      "g_val"
+    ],
+    "test": [
+      "g_test"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "img_1",
+      "group_id": "g_train",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_2",
+      "group_id": "g_val",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_3",
+      "group_id": "g_test",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img_4",
+      "group_id": "g_train",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "img_5",
+      "group_id": "g_val",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "img_6",
+      "group_id": "g_test",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    }
+  ]
+}

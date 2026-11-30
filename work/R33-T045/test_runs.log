@@ -1,0 +1,15 @@
+$ python3 -m unittest discover -s course-labs/r33-t045 -p "test_*.py" -v
+exit_code=0
+test_fitting_on_held_out_is_impossible_and_contamination_rejected (test_pipeline.TestR33T045.test_fitting_on_held_out_is_impossible_and_contamination_rejected) ... ok
+test_invalid_dimensions_and_out_of_range_pixels_rejected (test_pipeline.TestR33T045.test_invalid_dimensions_and_out_of_range_pixels_rejected) ... ok
+test_output_values_dtype_and_explicit_channel_shape (test_pipeline.TestR33T045.test_output_values_dtype_and_explicit_channel_shape) ... ok
+test_synthetic_fixture_schema_and_values (test_pipeline.TestR33T045.test_synthetic_fixture_schema_and_values) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+
+# Deliberate mismatch check (temporary scratch copy changing expected shape (2, 4, 4, 1) -> (2, 4, 4, 3))
+exit_code=1
+FAILED (failures=1)
