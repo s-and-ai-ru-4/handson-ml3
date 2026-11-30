@@ -1,0 +1,91 @@
+{
+  "dataset_name": "synthetic-daily-series-r33-t041",
+  "is_synthetic": true,
+  "schema": [
+    "record_id",
+    "timestamp",
+    "value"
+  ],
+  "split_policy": {
+    "shuffle": false,
+    "train_count": 6,
+    "validation_count": 2,
+    "test_count": 2
+  },
+  "records": [
+    {
+      "record_id": "d1",
+      "timestamp": "2026-01-01",
+      "value": 10
+    },
+    {
+      "record_id": "d2",
+      "timestamp": "2026-01-02",
+      "value": 12
+    },
+    {
+      "record_id": "d3",
+      "timestamp": "2026-01-03",
+      "value": 11
+    },
+    {
+      "record_id": "d4",
+      "timestamp": "2026-01-04",
+      "value": 13
+    },
+    {
+      "record_id": "d5",
+      "timestamp": "2026-01-05",
+      "value": 15
+    },
+    {
+      "record_id": "d6",
+      "timestamp": "2026-01-06",
+      "value": 14
+    },
+    {
+      "record_id": "d7",
+      "timestamp": "2026-01-07",
+      "value": 16
+    },
+    {
+      "record_id": "d8",
+      "timestamp": "2026-01-08",
+      "value": 18
+    },
+    {
+      "record_id": "d9",
+      "timestamp": "2026-01-09",
+      "value": 17
+    },
+    {
+      "record_id": "d10",
+      "timestamp": "2026-01-10",
+      "value": 19
+    }
+  ],
+  "negative_probes": {
+    "missing_id": {
+      "timestamp": "2026-01-01",
+      "value": 10
+    },
+    "duplicate_id": {
+      "record_id": "d2",
+      "timestamp": "2026-01-05",
+      "value": 15
+    },
+    "malformed_text_value": {
+      "record_id": "d1",
+      "timestamp": "2026-01-01",
+      "value": "not-a-number"
+    },
+    "malformed_tensor_value": {
+      "record_id": "d2",
+      "timestamp": "2026-01-02",
+      "value": [
+        12,
+        13
+      ]
+    }
+  }
+}
