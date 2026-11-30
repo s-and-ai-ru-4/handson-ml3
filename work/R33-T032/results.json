@@ -1,0 +1,219 @@
+{
+  "task_id": "R33-T032",
+  "environment": {
+    "python_version": "3.9.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "third_party_packages": "none (Python standard library only)"
+  },
+  "inputs": [
+    {
+      "record_id": "r1",
+      "group_id": "g1",
+      "x1": 0.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "r2",
+      "group_id": "g3",
+      "x1": 1.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "r3",
+      "group_id": "g4",
+      "x1": 2.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "r4",
+      "group_id": "g2",
+      "x1": 3.0,
+      "x2": 1.0,
+      "label": 0
+    },
+    {
+      "record_id": "r5",
+      "group_id": "g2",
+      "x1": 4.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "r6",
+      "group_id": "g3",
+      "x1": 5.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "r7",
+      "group_id": "g4",
+      "x1": 6.0,
+      "x2": 1.0,
+      "label": 1
+    },
+    {
+      "record_id": "r8",
+      "group_id": "g1",
+      "x1": 7.0,
+      "x2": 1.0,
+      "label": 1
+    }
+  ],
+  "expected_vs_actual": {
+    "train_record_ids": {
+      "expected": [
+        "r1",
+        "r4",
+        "r5",
+        "r8"
+      ],
+      "actual": [
+        "r1",
+        "r4",
+        "r5",
+        "r8"
+      ]
+    },
+    "val_record_ids": {
+      "expected": [
+        "r2",
+        "r6"
+      ],
+      "actual": [
+        "r2",
+        "r6"
+      ]
+    },
+    "test_record_ids": {
+      "expected": [
+        "r3",
+        "r7"
+      ],
+      "actual": [
+        "r3",
+        "r7"
+      ]
+    },
+    "test_predicted_labels": {
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ]
+    }
+  },
+  "pipeline_output": {
+    "task_id": "R33-T032",
+    "seed": 42,
+    "is_synthetic_smoke_fixture": true,
+    "disclaimer": "Pipeline verification only on 8 synthetic rows; not observations from the named real dataset and not evidence of real-world or clinical performance.",
+    "manifest": {
+      "strategy": "deterministic_group_stratified",
+      "splits": {
+        "train": {
+          "record_ids": [
+            "r1",
+            "r4",
+            "r5",
+            "r8"
+          ],
+          "group_ids": [
+            "g1",
+            "g2"
+          ],
+          "label_counts": {
+            "0": 2,
+            "1": 2
+          }
+        },
+        "val": {
+          "record_ids": [
+            "r2",
+            "r6"
+          ],
+          "group_ids": [
+            "g3"
+          ],
+          "label_counts": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "test": {
+          "record_ids": [
+            "r3",
+            "r7"
+          ],
+          "group_ids": [
+            "g4"
+          ],
+          "label_counts": {
+            "0": 1,
+            "1": 1
+          }
+        }
+      }
+    },
+    "model": {
+      "feature": "x1",
+      "threshold": 3.5,
+      "left_probs": [
+        1.0,
+        0.0
+      ],
+      "right_probs": [
+        0.0,
+        1.0
+      ]
+    },
+    "val_predictions": [
+      {
+        "record_id": "r2",
+        "predicted_label": 0,
+        "probabilities": [
+          1.0,
+          0.0
+        ],
+        "true_label": 0
+      },
+      {
+        "record_id": "r6",
+        "predicted_label": 1,
+        "probabilities": [
+          0.0,
+          1.0
+        ],
+        "true_label": 1
+      }
+    ],
+    "test_predictions": [
+      {
+        "record_id": "r3",
+        "predicted_label": 0,
+        "probabilities": [
+          1.0,
+          0.0
+        ],
+        "true_label": 0
+      },
+      {
+        "record_id": "r7",
+        "predicted_label": 1,
+        "probabilities": [
+          0.0,
+          1.0
+        ],
+        "true_label": 1
+      }
+    ]
+  },
+  "unittest_exit_code": 0,
+  "unittest_output": "test_chronological_time_series_split_and_future_leakage_rejection (test_pipeline.TestLeakageFreeSplitManifest) ... ok\ntest_fixture_contract_matches_literal_values (test_pipeline.TestLeakageFreeSplitManifest) ... ok\ntest_making_predictions_on_disjoint_splits (test_pipeline.TestLeakageFreeSplitManifest) ... ok\ntest_manifest_is_deterministic_disjoint_and_stratified (test_pipeline.TestLeakageFreeSplitManifest) ... ok\ntest_overlapping_record_ids_and_groups_are_rejected (test_pipeline.TestLeakageFreeSplitManifest) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK"
+}
