@@ -1,0 +1,221 @@
+{
+  "task_id": "R33-T046",
+  "note": "Evidence directory for coursework verification; remove work/R33-T046/ before any later upstream PR.",
+  "tool_versions": {
+    "python": "3.9.6",
+    "stdlib_only": true,
+    "numpy": null,
+    "scikit_learn": null
+  },
+  "inputs": {
+    "fixture": [
+      {
+        "record_id": "r1",
+        "group_id": "g1",
+        "x1": 0.0,
+        "x2": 1.0,
+        "label": 0
+      },
+      {
+        "record_id": "r2",
+        "group_id": "g2",
+        "x1": 1.0,
+        "x2": 1.0,
+        "label": 0
+      },
+      {
+        "record_id": "r3",
+        "group_id": "g3",
+        "x1": 2.0,
+        "x2": 1.0,
+        "label": 0
+      },
+      {
+        "record_id": "r4",
+        "group_id": "g1",
+        "x1": 3.0,
+        "x2": 1.0,
+        "label": 0
+      },
+      {
+        "record_id": "r5",
+        "group_id": "g1",
+        "x1": 4.0,
+        "x2": 1.0,
+        "label": 1
+      },
+      {
+        "record_id": "r6",
+        "group_id": "g2",
+        "x1": 5.0,
+        "x2": 1.0,
+        "label": 1
+      },
+      {
+        "record_id": "r7",
+        "group_id": "g3",
+        "x1": 6.0,
+        "x2": 1.0,
+        "label": 1
+      },
+      {
+        "record_id": "r8",
+        "group_id": "g1",
+        "x1": 7.0,
+        "x2": 1.0,
+        "label": 1
+      }
+    ],
+    "config": {
+      "schema_version": "1.0.0",
+      "seed": 42,
+      "feature_ordering": [
+        "x1",
+        "x2"
+      ],
+      "split_ids": {
+        "train": [
+          "r1",
+          "r4",
+          "r5",
+          "r8"
+        ],
+        "val": [
+          "r2",
+          "r6"
+        ],
+        "test": [
+          "r3",
+          "r7"
+        ]
+      },
+      "algorithm_settings": {
+        "model_type": "decision_tree_gini",
+        "criterion": "gini",
+        "splitter": "best",
+        "max_depth": 1,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1
+      }
+    }
+  },
+  "expected_vs_actual": {
+    "expected_val_predictions": {
+      "r2": 0,
+      "r6": 1
+    },
+    "actual_val_predictions": {
+      "r2": 0,
+      "r6": 1
+    },
+    "expected_test_predictions": {
+      "r3": 0,
+      "r7": 1
+    },
+    "actual_test_predictions": {
+      "r3": 0,
+      "r7": 1
+    },
+    "expected_split_accuracies": {
+      "train": 1.0,
+      "val": 1.0,
+      "test": 1.0
+    },
+    "actual_split_accuracies": {
+      "train": 1.0,
+      "val": 1.0,
+      "test": 1.0
+    },
+    "deliberate_failure_exit_code": 1
+  },
+  "run_output": {
+    "is_synthetic_pipeline_verification": true,
+    "disclaimer": "Synthetic 8-row classification fixture for pipeline verification only; not observations from the named real dataset and not evidence of real-world or clinical performance.",
+    "python_version": "3.9.6",
+    "config": {
+      "schema_version": "1.0.0",
+      "seed": 42,
+      "feature_ordering": [
+        "x1",
+        "x2"
+      ],
+      "split_ids": {
+        "train": [
+          "r1",
+          "r4",
+          "r5",
+          "r8"
+        ],
+        "val": [
+          "r2",
+          "r6"
+        ],
+        "test": [
+          "r3",
+          "r7"
+        ]
+      },
+      "algorithm_settings": {
+        "model_type": "decision_tree_gini",
+        "criterion": "gini",
+        "splitter": "best",
+        "max_depth": 1,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1
+      }
+    },
+    "split_ids": {
+      "train": [
+        "r1",
+        "r4",
+        "r5",
+        "r8"
+      ],
+      "val": [
+        "r2",
+        "r6"
+      ],
+      "test": [
+        "r3",
+        "r7"
+      ]
+    },
+    "tree": {
+      "is_leaf": false,
+      "feature_index": 0,
+      "feature_name": "x1",
+      "threshold": 3.5,
+      "left": {
+        "is_leaf": true,
+        "prediction": 0,
+        "samples": 2
+      },
+      "right": {
+        "is_leaf": true,
+        "prediction": 1,
+        "samples": 2
+      }
+    },
+    "split_predictions": {
+      "train": {
+        "r1": 0,
+        "r4": 0,
+        "r5": 1,
+        "r8": 1
+      },
+      "val": {
+        "r2": 0,
+        "r6": 1
+      },
+      "test": {
+        "r3": 0,
+        "r7": 1
+      }
+    },
+    "split_accuracies": {
+      "train": 1.0,
+      "val": 1.0,
+      "test": 1.0
+    }
+  }
+}
