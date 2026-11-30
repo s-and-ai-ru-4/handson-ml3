@@ -1,0 +1,277 @@
+{
+  "dataset_name": "synthetic-three-state-chain-r33-t044",
+  "is_synthetic": true,
+  "schema": [
+    "episode_id",
+    "state",
+    "action",
+    "next_state",
+    "reward",
+    "terminated"
+  ],
+  "environment": {
+    "start_state": 0,
+    "terminal_state": 2,
+    "terminal_entry_reward": 1.0,
+    "step_reward": 0.0,
+    "max_steps": 5,
+    "actions": [
+      "left",
+      "right"
+    ]
+  },
+  "splits": {
+    "train": [
+      "ep_train_right",
+      "ep_train_left",
+      "ep_train_mixed"
+    ],
+    "validation": [
+      "ep_val_right",
+      "ep_val_left"
+    ],
+    "test": [
+      "ep_test_right",
+      "ep_test_left"
+    ]
+  },
+  "discount_factor": 0.9,
+  "transitions": [
+    {
+      "episode_id": "ep_train_right",
+      "state": 0,
+      "action": "right",
+      "next_state": 1,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_right",
+      "state": 1,
+      "action": "right",
+      "next_state": 2,
+      "reward": 1.0,
+      "terminated": true
+    },
+    {
+      "episode_id": "ep_train_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_mixed",
+      "state": 0,
+      "action": "right",
+      "next_state": 1,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_mixed",
+      "state": 1,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_mixed",
+      "state": 0,
+      "action": "right",
+      "next_state": 1,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_train_mixed",
+      "state": 1,
+      "action": "right",
+      "next_state": 2,
+      "reward": 1.0,
+      "terminated": true
+    },
+    {
+      "episode_id": "ep_val_right",
+      "state": 0,
+      "action": "right",
+      "next_state": 1,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_val_right",
+      "state": 1,
+      "action": "right",
+      "next_state": 2,
+      "reward": 1.0,
+      "terminated": true
+    },
+    {
+      "episode_id": "ep_val_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_val_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_val_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_val_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_val_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_test_right",
+      "state": 0,
+      "action": "right",
+      "next_state": 1,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_test_right",
+      "state": 1,
+      "action": "right",
+      "next_state": 2,
+      "reward": 1.0,
+      "terminated": true
+    },
+    {
+      "episode_id": "ep_test_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_test_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_test_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_test_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    },
+    {
+      "episode_id": "ep_test_left",
+      "state": 0,
+      "action": "left",
+      "next_state": 0,
+      "reward": 0.0,
+      "terminated": false
+    }
+  ],
+  "canonical_examples": {
+    "classification": {
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "prediction": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "regression": {
+      "truth": [
+        1,
+        2,
+        3
+      ],
+      "prediction": [
+        1,
+        3,
+        2
+      ]
+    },
+    "ch18_discount": {
+      "rewards": [
+        10,
+        0,
+        -50
+      ],
+      "discount_factor": 0.8
+    }
+  }
+}
