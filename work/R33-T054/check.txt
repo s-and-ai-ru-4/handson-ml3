@@ -1,0 +1,6 @@
+command: python3 -m unittest discover -s course-labs/r33-t054 -p "test_*.py"
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

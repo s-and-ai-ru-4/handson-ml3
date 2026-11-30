@@ -1,0 +1,13 @@
+{
+  "dataset_type": "synthetic image CPU smoke fixture",
+  "schema": {"record_id": "stable string", "group_id": "stable string", "pixels": "4x4 integer matrix", "label": "integer 0 or 1"},
+  "splits": {"train": ["s1", "s2", "s3"], "validation": ["s4"], "test": ["s5", "s6"]},
+  "records": [
+    {"record_id": "s1", "group_id": "sg1", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+    {"record_id": "s2", "group_id": "sg2", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+    {"record_id": "s3", "group_id": "sg3", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+    {"record_id": "s4", "group_id": "sg4", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1},
+    {"record_id": "s5", "group_id": "sg5", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1},
+    {"record_id": "s6", "group_id": "sg6", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1}
+  ]
+}
