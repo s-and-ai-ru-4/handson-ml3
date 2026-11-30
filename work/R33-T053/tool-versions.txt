@@ -1,0 +1,2 @@
+Python 3.14.7
+platform: macOS-27.2.1-arm64-arm-64bit-Mach-O
